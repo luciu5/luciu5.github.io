@@ -3,12 +3,14 @@ title: "Charles Taragin"
 output: bookdown::html_document2
 ---
 <figure id="historical-cartoon-container">
-  <img src="the_bosses_of_the_senate.jpg" id="historical-cartoon" alt="The Bosses of the Senate">
-  <figcaption class="cartoon-caption"><em>The Bosses of the Senate</em> by Joseph Keppler (1889). Public Domain.</figcaption>
+  <img src="the_bosses_of_the_senate.jpg" id="historical-cartoon" alt="Cartoon of corporate trusts towering over senators in the U.S. Senate chamber">
+  <figcaption class="cartoon-caption"><em>The Bosses of the Senate</em> by Joseph Keppler, 1889. Public domain.</figcaption>
 </figure>
 
-I am a Principal Economist at the Board of Governors of the Federal Reserve System and previously served as an economist at the Federal Trade Commission and the Department of Justice Antitrust Division. My research focuses on antitrust and competition policy, especially merger review, market definition, and the use of economic evidence under uncertainty.
+I am a Principal Economist at the Board of Governors of the Federal Reserve System. My [research](research.html) focuses on market definition and merger review. I study how economists’ assumptions about competition shape their predictions of who gains and who loses from a merger.
 
-Across nearly two decades of public service, I have led economic investigations and supported high-profile litigations involving retail banking, semiconductors, health insurance, cinema and radio advertising, airlines, and parking services. Banking is an important application of this broader agenda: it has been central to U.S. merger law since *Philadelphia National Bank* and offers unusually rich public data for studying merger effects.
+Before joining the Board, I worked as an economist at the Federal Trade Commission and the Antitrust Division of the U.S. Department of Justice. Over nearly two decades in public service, I have led economic investigations and supported litigation involving retail banking, semiconductors, airlines, cinema and radio advertising, and parking services.
 
-To support this enforcement and policy analysis, I develop open-source software—including the R packages `antitrust`, `trade`, and `competitiontoolbox`—that translates modern structural industrial organization models into practical quantitative tools.
+I often study banking because detailed public data make it possible to revisit mergers that shaped U.S. antitrust law. In a [working paper on four Supreme Court decisions](papers/sc_mergereff.pdf), my coauthors and I ask whether the projected gains from those mergers would have reached depositors across income groups.
+
+I also develop the [ioverse](software.html), a collection of seven open-source R packages for antitrust and trade policy analysis. Each package is under active development in its own GitHub repository and is available separately through [R-universe](https://oligopod.r-universe.dev/packages).

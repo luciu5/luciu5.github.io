@@ -10,6 +10,7 @@ date: "`r format(Sys.time(), '%B %Y')`"
 output: 
   vitae::awesomecv:
     keep_tex: true
+    pandoc_args: ["--to=latex-smart"]
 header-includes:
   - \definecolor{awesome-teal}{HTML}{0f766e}
   - \colorlet{awesome}{awesome-teal}
@@ -29,7 +30,7 @@ header-includes:
 knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message = FALSE)
 library(vitae)
 
-education <- data.frame(degree=c("PhD","Masters","Masters","Bachelors"),
+education <- data.frame(degree=c("PhD","Master’s","Master’s","Bachelor’s"),
                                  type=c("Economics","Economics","Public Policy", "Economics"),
                                  inst=rep(c("University of Michigan","University of Chicago"),each=2),
                                  year=c(2007,2004,2000,1999)
@@ -37,63 +38,63 @@ education <- data.frame(degree=c("PhD","Masters","Masters","Bachelors"),
 
 experience_doj <- data.frame(
   what="Economist",
-  when="September 2007 - May 2019",                       
+  when="September 2007–May 2019",
   with="Antitrust Division, U.S. Department of Justice",
-  where="Washington DC",
+  where="Washington, DC",
   why=c(
-    "Served as an economist on major merger investigations and litigations, including Anthem / Cigna (health insurance), American Airlines / US Airways (airlines), National CineMedia / Screenvision (cinema advertising), Twin America ('hop-on, hop-off' tour buses), Standard Parking / Central Parking (parking facilities), and radio station advertising mergers.",
-    "Modeled market-wide pricing and welfare impacts of Washer and Steel tariffs and import quotas proposed during the first Trump administration.",
-    "Authored core code and mathematical frameworks (in R and Stata) for horizontal merger, tariff, and quota simulations used frequently in Antitrust Division investigations.",
-    "Designed and coded interactive web interfaces for merger and tariff simulation tools.",
-    "Designed and maintained massive databases (exceeding 10 TB) to support complex antitrust investigations and federal court litigation."
+    "Worked on merger investigations and litigation involving health insurance (Anthem/Cigna), airlines (American Airlines/US Airways), cinema advertising (National CineMedia/Screenvision), sightseeing buses (Twin America), parking (Standard Parking/Central Parking), and radio advertising.",
+    "Modeled how proposed tariffs and import quotas on washing machines and steel would affect prices and welfare during the first Trump administration.",
+    "Developed the economic models and wrote core R and Stata code for simulations of horizontal mergers, tariffs, and quotas used in Antitrust Division investigations.",
+    "Built web interfaces for merger and tariff simulations.",
+    "Designed and maintained databases of more than 10 TB to support antitrust investigations and federal litigation."
   )
 )
 
 experience_ftc <- data.frame(
   what="Economist",
-  when="June 2019 - September 2022",                       
+  when="June 2019–September 2022",
   with="Federal Trade Commission",
-  where="Washington DC",
+  where="Washington, DC",
   why=c(
-    "Collaborated with attorneys to model and quantify competitive effects in merger investigations, including vertical integration in the NVIDIA / ARM semiconductor merger (FTC challenge)."
+    "Worked with attorneys to assess how mergers would affect competition. Analyzed vertical integration in the FTC’s challenge to NVIDIA’s proposed acquisition of Arm."
   )
 )
 
 experience_frb <- data.frame(
   what="Principal Economist",
-  when="September 2022 - present",                       
+  when="September 2022–present",
   with="Federal Reserve Board",
-  where="Washington DC",
+  where="Washington, DC",
   why=c(
-    "Lead the economic analysis of bank mergers and divestitures, including the high-profile Capital One / Discover merger (joint Board and DOJ investigation)."
+    "Lead economic analyses of bank mergers and divestitures, including the Board’s joint investigation with the U.S. Department of Justice into the Capital One/Discover merger."
   )
 )
 
-presentations <- data.frame(what = c("Federal Trade Commission","DC IO Day","International Industrial Organization Conference","Federal Trade Commission","International Competition Network","International Industrial Organization Conference","Federal Communication Commission","U.S. Department of Justice"),
+presentations <- data.frame(what = c("Federal Trade Commission","DC IO Day","International Industrial Organization Conference","Federal Trade Commission","International Competition Network","International Industrial Organization Conference","Federal Communications Commission","U.S. Department of Justice"),
                             when=   c("11/2025","5/2019","4/2019","6/2018, 7/2018","2018","2018","8/2018, 2013","2012, 2017")
 )
 
-service <- data.frame(what=c("Acting Advisor to Commissioner Noah Phillips", "US DoJ/KFTC Knowledge Exchange Program","Algorithmic Document Review","R Training"),
-                      when=c("2020", "2018","2017","2012 - present"),
-                      why= c("Served as Acting Advisor to Commissioner Noah Phillips for three months.",
-                             "Organized, co-authored and co-taught a 3 day training program for new economists at the Korean Free Trade Commission (KFTC). The purpose of this program was to train KFTC economists in how to analyze horizontal mergers.",
-                             "Trained a series of machine learning classifiers to predict if a document is pertinent to an investigation. Once these models have been fully tested, they will greatly reduce the time needed to review the massive amount of documents received by the Antritrust Division.",
-                             "Authored and co-taught a series of short courses for Economists  and Research Analysts on R. Covered topics included: data analysis, plotting, regression analysis, mapping, interfacing with databases, and antitrust analysis.")
+service <- data.frame(what=c("Acting Advisor to Commissioner Noah Phillips", "U.S. DOJ/KFTC Knowledge Exchange Program","Algorithmic Document Review","R Training"),
+                      when=c("2020", "2018","2017","2012–present"),
+                      why= c("Advised Federal Trade Commissioner Noah Phillips for three months.",
+                             "Organized, co-wrote, and co-taught a three-day course on horizontal merger analysis for new economists at the Korea Fair Trade Commission (KFTC).",
+                             "Trained machine learning models to identify documents relevant to Antitrust Division investigations.",
+                             "Wrote and co-taught short courses for economists and research analysts on using R for data analysis, visualization, regression, mapping, database access, and antitrust analysis.")
                       )
 awards <- data.frame(when=c(2025, 2019, 2017:2014, 2010),
-                     what=c("Team Special Achievement Award for work on Capital One/Discover Merger",
-                            "EAG Management Award For Positive Externality",
+                     what=c("Team Special Achievement Award for work on the Capital One/Discover merger",
+                            "EAG Management Award for Positive Externality",
                             "Team Award for work on Anthem/Cigna litigation",
-                            "EAG Management Award For Extraordinary Achievement",
-                            "Team Award for work on National Cinemedia/Screenvision litigation",
+                            "EAG Management Award for Extraordinary Achievement",
+                            "Team Award for work on National CineMedia/Screenvision litigation",
                             "Team Award for work on American/US Airways litigation",
-                            "EAG Management Award For Pushing Frontiers"
+                            "EAG Management Award for Pushing Frontiers"
                             )
                      )
 
 ```
-## Executive Summary
-Antitrust and competition-policy economist with over 15 years of experience leading high-profile merger investigations at the Federal Reserve Board, Federal Trade Commission, and Department of Justice. Specialist in merger review under uncertainty, horizontal and vertical merger simulation, spatial market definition, and industrial organization. Developer of standard open-source R packages for antitrust simulation and policy analysis.
+## Professional Summary
+I have nearly two decades of experience in merger investigations and litigation across three federal agencies. My research focuses on geographic market definition, simulations of horizontal and vertical mergers, and the role of uncertainty in merger review. I develop open-source R packages for antitrust and trade policy analysis.
 
 ## Experience
 ```{r experience}
@@ -129,6 +130,7 @@ detailed_entries(education,
                  where = inst)
 ```
 
+\filbreak
 ## Publications
 ```{r publications}
 bibliography_entries("published.bib")
@@ -139,27 +141,27 @@ bibliography_entries("published.bib")
 bibliography_entries("underreview.bib")
 ```
 
+## Working Papers
+```{r working}
+filter(bibliography_entries("working.bib"), note == "Working paper")
+```
+
 ## In Progress
 ```{r progress}
 bibliography_entries("progress.bib")
 ```
 
-## R Software Packages
-```{r rpkgs}
-rpkgs <- data.frame(
-  package = c("antitrust", "trade", "competitiontoolbox"),
-  title = c("Tools for Antitrust Practitioners", "Tools for Trade Policy Analysis", "Graphical User Interface for Antitrust and Trade Packages"),
-  description = c("A collection of tools for antitrust practitioners, including merger simulation models, market definition, and equilibrium pricing. Calibrates demand parameters and simulates mergers under various differentiated products demand systems including logit, nested logit, ces, and aids.",
-                  "A collection of tools for trade policy analysis. Provides trade policy practitioners with a tractable framework for simulating the effects of tariffs, quotas, and other trade policy measures on market outcomes.",
-                  "A graphical user interface for the antitrust and trade R packages. Provides an interactive interface for conducting merger simulations, market definition analysis, and trade policy analysis without requiring R programming knowledge.")
-)
+## Open-Source Software
 
-detailed_entries(rpkgs,
-                 what = package,
-                 why = description
-)
-```
+I develop the [ioverse](https://luciu5.github.io/software.html), a collection of seven R packages. Each is under active development in its own GitHub repository and is available separately through [R-universe](https://oligopod.r-universe.dev/packages).
 
+* **antitrust**, **coordination**, and **vertical** model horizontal mergers, coordinated effects, and bargaining in supply chains.
+* **trade** simulates the effects of tariffs and quotas.
+* **financial** models the role of debt and bank liquidity in mergers.
+* **antitrustBayes** combines predictions from different models of competition using Bayesian methods.
+* **competitiontoolbox** provides a graphical interface for merger and trade policy simulations.
+
+\filbreak
 ## Presentations
 ```{r presentations}
 detailed_entries(presentations,
@@ -185,12 +187,12 @@ detailed_entries(awards,
                  when = when)
 ```
 
-## Technical Skills & Competencies
+## Technical Skills
 ```{r skills}
 skills_data <- data.frame(
   class = c("Methods", "Programming", "Databases"),
-  skills = c("Merger Simulation, Structural Econometrics, Spatial Market Definition, Bargaining Models",
-             "R (Core Package Developer), Python, C++, Java",
+  skills = c("Merger simulation, structural econometrics, geographic market definition, bargaining models",
+             "R (package development), Python, C++, Java",
              "PostgreSQL, DuckDB, SQLite, PostGIS, MySQL")
 )
 

@@ -285,7 +285,36 @@ a:hover {
     margin-bottom: 0;
 }
 
-.software-card pre {
+.software-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.software-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+}
+
+.software-card h3 {
+    font-size: 1.2em;
+    overflow-wrap: anywhere;
+}
+
+.software-card p {
+    font-size: 0.95em;
+}
+
+.software-card .paper-links {
+    margin-top: auto;
+    padding-top: 14px;
+    flex-wrap: wrap;
+}
+
+.software-card .paper-links a {
+    font-size: 1em;
+}
+
+#installation pre {
     margin: 1rem 0 0.5rem 0;
     background: var(--bg-primary);
     border: 1px solid var(--card-border);

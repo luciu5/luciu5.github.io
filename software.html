@@ -33,7 +33,7 @@
 <script src="site_libs/highlightjs-9.12.0/highlight.js"></script>
 <link href="site_libs/font-awesome-6.5.2/css/all.min.css" rel="stylesheet" />
 <link href="site_libs/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet" />
-<meta name="description" content="Charles Taragin is an antitrust and competition-policy economist specializing in merger review under uncertainty.">
+<meta name="description" content="Charles Taragin studies competition, market definition, and merger effects. Explore his research and open-source R packages for antitrust and trade policy analysis.">
 
 <style type="text/css">
   code{white-space: pre-wrap;}
@@ -291,41 +291,102 @@ $(document).ready(function () {
 </div>
 
 
-<p>I develop open-source software that makes antitrust and trade-policy simulation models available to researchers, practitioners, and students. These packages implement tools for merger simulation, market definition, tariff and quota analysis, and graphical interfaces for applied competition policy.</p>
 <div id="r-packages" class="section level2">
-<h2>R Packages</h2>
+<h2>The ioverse</h2>
+<p>The <strong>ioverse</strong> brings together seven open-source R packages for analyzing mergers, competition, and trade policy. Each package is under active development in its own GitHub repository. You can install each package separately from the <a href="https://oligopod.r-universe.dev/packages">oligopod R-universe</a>, which tracks development on GitHub.</p>
+<p>The <a href="https://github.com/oligopod/ioverse">shared ioverse repository</a> provides tools to install the packages as a group and check their compatibility. Three packages also have CRAN releases, which may differ from the development versions on R-universe.</p>
 <div class="software-grid">
 <div class="software-card">
 <h3>
 antitrust
 </h3>
 <p class="software-subtitle">
-Tools for Antitrust Practitioners
+Horizontal mergers
 </p>
 <p>
-Implements merger simulation and calibration tools for differentiated-products demand, auctions, bargaining, vertical settings, upward pricing pressure, and related antitrust models.
+Compare merger predictions across models of price competition, quantity competition, and auctions.
 </p>
-<pre><code>install.packages("antitrust")</code></pre>
-<div class="paper-links">
-<p><a href="https://CRAN.R-project.org/package=antitrust" target="_blank"><i class="fas fa-external-link-alt"></i> CRAN</a>
-<a href="https://github.com/luciu5/antitrust" target="_blank"><i class="fab fa-github"></i> GitHub</a></p>
+<p class="paper-links">
+<a href="https://oligopod.r-universe.dev/antitrust">R-universe</a>
+<a href="https://github.com/luciu5/antitrust"><i class="fab fa-github"></i> GitHub</a>
+<a href="https://CRAN.R-project.org/package=antitrust">CRAN release</a>
+</p>
 </div>
+<div class="software-card">
+<h3>
+coordination
+</h3>
+<p class="software-subtitle">
+Coordinated effects
+</p>
+<p>
+Study how a merger affects pricing incentives when firms interact repeatedly, follow a price leader, or compete with smaller rivals.
+</p>
+<p class="paper-links">
+<a href="https://oligopod.r-universe.dev/coordination">R-universe</a>
+<a href="https://github.com/luciu5/coordination"><i class="fab fa-github"></i> GitHub</a>
+</p>
+</div>
+<div class="software-card">
+<h3>
+vertical
+</h3>
+<p class="software-subtitle">
+Supply chain bargaining
+</p>
+<p>
+Model bargaining between suppliers and retailers to predict how a merger affects wholesale and retail prices.
+</p>
+<p class="paper-links">
+<a href="https://oligopod.r-universe.dev/vertical">R-universe</a>
+<a href="https://github.com/luciu5/vertical"><i class="fab fa-github"></i> GitHub</a>
+</p>
 </div>
 <div class="software-card">
 <h3>
 trade
 </h3>
 <p class="software-subtitle">
-Tools for Trade Policy Analysis
+Tariffs and quotas
 </p>
 <p>
-Provides tools for simulating tariff, quota, and trade-policy effects using applied economic models that support transparent policy analysis.
+Estimate how tariffs and import quotas affect buyers, domestic and foreign producers, and government revenue.
 </p>
-<pre><code>install.packages("trade")</code></pre>
-<div class="paper-links">
-<p><a href="https://CRAN.R-project.org/package=trade" target="_blank"><i class="fas fa-external-link-alt"></i> CRAN</a>
-<a href="https://github.com/luciu5/trade" target="_blank"><i class="fab fa-github"></i> GitHub</a></p>
+<p class="paper-links">
+<a href="https://oligopod.r-universe.dev/trade">R-universe</a>
+<a href="https://github.com/luciu5/trade"><i class="fab fa-github"></i> GitHub</a>
+<a href="https://CRAN.R-project.org/package=trade">CRAN release</a>
+</p>
 </div>
+<div class="software-card">
+<h3>
+financial
+</h3>
+<p class="software-subtitle">
+Debt and bank liquidity
+</p>
+<p>
+Examine how corporate debt and bank liquidity shape the effects of a merger on prices and default risk.
+</p>
+<p class="paper-links">
+<a href="https://oligopod.r-universe.dev/financial">R-universe</a>
+<a href="https://github.com/luciu5/financial"><i class="fab fa-github"></i> GitHub</a>
+</p>
+</div>
+<div class="software-card">
+<h3>
+antitrustBayes
+</h3>
+<p class="software-subtitle">
+Bayesian policy analysis
+</p>
+<p>
+Use market data to weigh different models of competition, then combine their predictions to estimate the effects of mergers and trade policies.
+</p>
+<p class="paper-links">
+<a href="https://oligopod.r-universe.dev/antitrustBayes">R-universe</a>
+<a href="https://github.com/luciu5/antitrustBayes"><i class="fab fa-github"></i> GitHub</a>
+</p>
 </div>
 <div class="software-card">
 <h3>
@@ -335,16 +396,28 @@ competitiontoolbox
 Graphical Tools for Competition and Tariff Policy
 </p>
 <p>
-Offers a graphical interface for selected antitrust and competition-policy tools, lowering the barrier to exploring simulation models and diagnostics.
+Simulate horizontal and vertical mergers, tariffs, and quotas in a Shiny app without writing R code.
 </p>
-<pre><code>install.packages("competitiontoolbox")</code></pre>
-<div class="paper-links">
-<p><a href="https://CRAN.R-project.org/package=competitiontoolbox" target="_blank"><i class="fas fa-external-link-alt"></i> CRAN</a>
-<a href="https://github.com/luciu5/competitiontoolbox" target="_blank"><i class="fab fa-github"></i> GitHub</a>
-<a href="https://daag.shinyapps.io/ct_shiny/" target="_blank"><i class="fas fa-display"></i> Public Instance</a></p>
+<p class="paper-links">
+<a href="https://oligopod.r-universe.dev/competitiontoolbox">R-universe</a>
+<a href="https://github.com/luciu5/competitiontoolbox"><i class="fab fa-github"></i> GitHub</a>
+<a href="https://CRAN.R-project.org/package=competitiontoolbox">CRAN release</a>
+<a href="https://daag.shinyapps.io/ct_shiny/"><i class="fas fa-display"></i> Open app</a>
+</p>
 </div>
 </div>
 </div>
+<div id="installation" class="section level2">
+<h2>Installation</h2>
+<p>Run this code in a fresh R session to install the graphical interface and its dependencies. For a different package, replace <code>competitiontoolbox</code> with its name.</p>
+<pre><code>repos &lt;- c(
+  oligopod = &quot;https://oligopod.r-universe.dev&quot;,
+  Stan = &quot;https://stan-dev.r-universe.dev&quot;,
+  CRAN = &quot;https://cloud.r-project.org&quot;
+)
+install.packages(&quot;competitiontoolbox&quot;, repos = repos)</code></pre>
+<p>The <a href="https://github.com/oligopod/ioverse#install-from-r-universe">installation guide</a> explains how to install all seven packages together. To fit Stan models with <code>antitrustBayes</code>, you’ll also need CmdStan and a C++ toolchain.</p>
+<p>You can also install <code>antitrust</code>, <code>trade</code>, and <code>competitiontoolbox</code> from CRAN. For example, run <code>install.packages("antitrust")</code> with your usual CRAN mirror.</p>
 </div>
 
 <script src="script.js"></script>
