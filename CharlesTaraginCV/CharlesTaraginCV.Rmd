@@ -3,7 +3,8 @@ name: "Charles Taragin"
 position: "Principal Economist"
 address: "1801 K St NW, Washington, DC 20006"
 phone: 734-276-6812
-www: "luciu5.github.io"
+www: "charlestaragin.com"
+github: "luciu5"
 linkedin: "charles-taragin-b950a668"
 email: "ctaragin@gmail.com"
 date: "`r format(Sys.time(), '%B %Y')`"
@@ -12,18 +13,21 @@ output:
     keep_tex: true
     pandoc_args: ["--to=latex-smart"]
 header-includes:
+  - \usepackage{xurl}
+  - \urlstyle{same}
   - \definecolor{awesome-teal}{HTML}{0f766e}
   - \colorlet{awesome}{awesome-teal}
-  - \geometry{left=2.2cm, top=2.2cm, right=2.2cm, bottom=2.2cm, footskip=.6cm}
-  - \renewcommand{\acvHeaderAfterNameSkip}{1.2mm}
-  - \renewcommand{\acvHeaderAfterPositionSkip}{1.0mm}
-  - \renewcommand{\acvHeaderAfterAddressSkip}{0.8mm}
-  - \renewcommand{\acvHeaderAfterSocialSkip}{8.0mm}
-  - \renewcommand{\acvSectionTopSkip}{5.8mm}
-  - \renewcommand{\acvSectionContentTopSkip}{4.0mm}
-  - \renewenvironment{cvitems}{\vspace{0.1mm}\begin{justify}\begin{itemize}[leftmargin=2.5ex, nosep, itemsep=3.8pt]\setlength{\parskip}{1.5pt}\renewcommand{\labelitemi}{\bullet}}{\end{itemize}\end{justify}\vspace{0.4mm}}
+  - \geometry{left=2.0cm, top=1.75cm, right=2.0cm, bottom=1.75cm, footskip=.55cm}
+  - \renewcommand{\acvHeaderAfterNameSkip}{1.0mm}
+  - \renewcommand{\acvHeaderAfterPositionSkip}{0.8mm}
+  - \renewcommand{\acvHeaderAfterAddressSkip}{0.6mm}
+  - \renewcommand{\acvHeaderAfterSocialSkip}{5.5mm}
+  - \renewcommand{\acvSectionTopSkip}{4.2mm}
+  - \renewcommand{\acvSectionContentTopSkip}{2.5mm}
+  - \renewenvironment{cvitems}{\vspace{0.1mm}\begin{justify}\begin{itemize}[leftmargin=2.5ex, nosep, itemsep=2.5pt]\setlength{\parskip}{1.0pt}\renewcommand{\labelitemi}{\bullet}}{\end{itemize}\end{justify}\vspace{0.2mm}}
   - \let\oldcventry\cventry
-  - \renewcommand*{\cventry}[5]{\oldcventry{#1}{#2}{#3}{#4}{#5}\vspace{0.35mm}}
+  - \renewcommand*{\cventry}[5]{\oldcventry{#1}{#2}{#3}{#4}{#5}\par\vspace{-1.6mm}}
+  - \AtBeginDocument{\fontsize{9.5pt}{1.35em}\bodyfontlight\color{text}}
 ---
 
 ```{r setup, include=FALSE}
@@ -56,7 +60,8 @@ experience_ftc <- data.frame(
   with="Federal Trade Commission",
   where="Washington, DC",
   why=c(
-    "Worked with attorneys to assess how mergers would affect competition. Analyzed vertical integration in the FTC’s challenge to NVIDIA’s proposed acquisition of Arm."
+    "Evaluated horizontal and vertical mergers alongside FTC attorneys, including vertical integration in the FTC’s challenge to NVIDIA’s proposed acquisition of Arm.",
+    "Served as Acting Advisor to Federal Trade Commissioner Noah Phillips (2020), advising on competition policy and enforcement matters."
   )
 )
 
@@ -66,7 +71,9 @@ experience_frb <- data.frame(
   with="Federal Reserve Board",
   where="Washington, DC",
   why=c(
-    "Lead economic analyses of bank mergers and divestitures, including the Board’s joint investigation with the U.S. Department of Justice into the Capital One/Discover merger."
+    "Lead economic analyses of multiple regional and national bank mergers and divestitures, including the Board’s joint investigation with the U.S. Department of Justice into the Capital One/Discover merger.",
+    "Conduct research on banking competition, geographic market definition, retail bank entry, corporate financial structure, and merger screening, publishing in peer-reviewed journals and the Federal Reserve’s FEDS series.",
+    "Mentor Federal Reserve research assistants and coauthor empirical banking research with them on distance-based market definition, retail branch entry and survival, and historical Supreme Court bank merger cases."
   )
 )
 
@@ -74,10 +81,9 @@ presentations <- data.frame(what = c("Federal Trade Commission","DC IO Day","Int
                             when=   c("11/2025","5/2019","4/2019","6/2018, 7/2018","2018","2018","8/2018, 2013","2012, 2017")
 )
 
-service <- data.frame(what=c("Acting Advisor to Commissioner Noah Phillips", "U.S. DOJ/KFTC Knowledge Exchange Program","Algorithmic Document Review","R Training"),
-                      when=c("2020", "2018","2017","2012–present"),
-                      why= c("Advised Federal Trade Commissioner Noah Phillips for three months.",
-                             "Organized, co-wrote, and co-taught a three-day course on horizontal merger analysis for new economists at the Korea Fair Trade Commission (KFTC).",
+service <- data.frame(what=c("U.S. DOJ/KFTC Knowledge Exchange Program","Algorithmic Document Review","R Training"),
+                      when=c("2018","2017","2012–present"),
+                      why= c("Organized, co-wrote, and co-taught a three-day course on horizontal merger analysis for new economists at the Korea Fair Trade Commission (KFTC).",
                              "Trained machine learning models to identify documents relevant to Antitrust Division investigations.",
                              "Wrote and co-taught short courses for economists and research analysts on using R for data analysis, visualization, regression, mapping, database access, and antitrust analysis.")
                       )
@@ -153,7 +159,7 @@ bibliography_entries("progress.bib")
 
 ## Open-Source Software
 
-I develop the [ioverse](https://luciu5.github.io/software.html), a collection of seven R packages. Each is under active development in its own GitHub repository and is available separately through [R-universe](https://oligopod.r-universe.dev/packages).
+I develop the [ioverse](https://charlestaragin.com/software.html), a collection of seven R packages. Each is under active development in its own GitHub repository and is available separately through [R-universe](https://oligopod.r-universe.dev/packages).
 
 * **antitrust**, **coordination**, and **vertical** model horizontal mergers, coordinated effects, and bargaining in supply chains.
 * **trade** simulates the effects of tariffs and quotas.
@@ -171,6 +177,7 @@ detailed_entries(presentations,
 ```
 
 
+\vspace{3mm}
 ## Service
 ```{r service}
 detailed_entries(service,
@@ -187,6 +194,7 @@ detailed_entries(awards,
                  when = when)
 ```
 
+\vspace{3mm}
 ## Technical Skills
 ```{r skills}
 skills_data <- data.frame(
