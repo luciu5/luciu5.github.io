@@ -13,6 +13,10 @@ include-in-header:
         "author": {
           "@id": "https://charlestaragin.com/#person"
         },
+        "sameAs": [
+          "https://github.com/oligopod",
+          "https://oligopod.r-universe.dev/packages"
+        ],
         "mainEntity": {
           "@type": "ItemList",
           "itemListElement": [
@@ -87,11 +91,17 @@ include-in-header:
 
 ## The ioverse {#r-packages}
 
-The **ioverse** brings together seven open-source R packages for analyzing mergers, competition, and trade policy. Each package is under active development in its own GitHub repository.
+The **ioverse** brings together seven open-source R packages for analyzing mergers, competition, and trade policy. Each package is under active development in its own GitHub repository, coordinated under the [oligopod GitHub organization](https://github.com/oligopod).
 
 **For the current development versions, use [R-universe](https://oligopod.r-universe.dev/packages).** CRAN offers older versions of `antitrust`, `trade`, and `competitiontoolbox`.
 
 You can [install each package separately](#installation) or use the tools in the [shared ioverse repository](https://github.com/oligopod/ioverse) to install all seven and check their compatibility.
+
+<p class="paper-links">
+<a href="https://github.com/oligopod"><i class="bi bi-github" aria-hidden="true"></i> oligopod on GitHub</a>
+<a href="https://github.com/oligopod/ioverse"><i class="bi bi-box-seam" aria-hidden="true"></i> ioverse repo</a>
+<a href="https://oligopod.r-universe.dev/packages"><i class="bi bi-globe2" aria-hidden="true"></i> R-universe</a>
+</p>
 
 <div class="software-grid">
 <div class="software-card">

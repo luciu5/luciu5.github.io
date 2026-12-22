@@ -40,6 +40,7 @@ include-in-header:
             ],
             "sameAs": [
               "https://github.com/luciu5",
+              "https://github.com/oligopod",
               "https://www.linkedin.com/in/charles-taragin-b950a668",
               "https://oligopod.r-universe.dev/packages"
             ]
@@ -60,4 +61,4 @@ Before joining the Board, I worked as an economist at the Federal Trade Commissi
 
 I often study banking because detailed public data make it possible to revisit mergers that shaped U.S. antitrust law. In a [working paper on four Supreme Court decisions](papers/sc_mergereff.pdf), my coauthors and I ask whether the projected gains from those mergers would have reached depositors across income groups.
 
-I also develop the [ioverse](software.qmd), a collection of seven open-source R packages for antitrust and trade policy analysis. Each package is under active development in its own GitHub repository and is available separately through [R-universe](https://oligopod.r-universe.dev/packages).
+I also develop the [ioverse](software.qmd), a collection of seven open-source R packages for antitrust and trade policy analysis. Each package is under active development in its own GitHub repository, coordinated under the [oligopod](https://github.com/oligopod) GitHub organization and available separately through [R-universe](https://oligopod.r-universe.dev/packages).

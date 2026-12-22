@@ -169,7 +169,7 @@
 // PAGE 1 — SUMMARY, EXPERIENCE, EDUCATION
 // =============================================================================
 #section("Professional Summary")
-I have nearly two decades of experience in merger investigations and litigation across three federal agencies. My research focuses on geographic market definition, simulations of horizontal and vertical mergers, and the role of uncertainty in merger review. I develop open-source R packages for antitrust and trade policy analysis.
+I have nearly two decades of experience in merger investigations and litigation across three federal agencies. My research focuses on geographic market definition, simulations of horizontal and vertical mergers, and the role of uncertainty in merger review. I develop open-source R software for counterfactual policy simulation, specializing in antitrust and trade.
 
 #section("Experience")
 
@@ -258,7 +258,7 @@ I have nearly two decades of experience in merger investigations and litigation 
 
 #section("Open-Source Software")
 
-I develop the #link("https://charlestaragin.com/software.html")[ioverse], a collection of seven R packages. Each is under active development in its own GitHub repository and is available separately through #link("https://oligopod.r-universe.dev/packages")[R-universe].
+I develop the #link("https://charlestaragin.com/software.html")[ioverse], a collection of seven R packages coordinated under the #link("https://github.com/oligopod")[oligopod] GitHub organization. Each package is under active development in its own repository and is available separately through #link("https://oligopod.r-universe.dev/packages")[R-universe].
 
 #v(0.25em)
 #set list(

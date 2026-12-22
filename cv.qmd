@@ -21,6 +21,8 @@ include-in-header:
 <a class="cv-download-btn" href="CharlesTaraginCV/CharlesTaraginCV.pdf" target="_blank" rel="noopener noreferrer"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i> Download CV (PDF)</a>
 </p>
 
+I have nearly two decades of experience in merger investigations and litigation across three federal agencies. My research focuses on geographic market definition, simulations of horizontal and vertical mergers, and the role of uncertainty in merger review. I develop open-source R software for counterfactual policy simulation, specializing in antitrust and trade.
+
 ## Experience
 
 <div class="cv-entry">
@@ -71,7 +73,7 @@ include-in-header:
 
 ## Research & Software
 
-See [Research](research.qmd) for published papers, working papers, and code repositories, and [Software](software.qmd) for the seven open-source R packages in the **ioverse**.
+See [Research](research.qmd) for published papers, working papers, and code repositories, and [Software](software.qmd) for the seven open-source R packages in the **ioverse** (coordinated under the [oligopod](https://github.com/oligopod) GitHub organization and [R-universe](https://oligopod.r-universe.dev/packages)).
 
 ## Service & Training
 
