@@ -12,18 +12,18 @@ include-in-header:
         "@graph": [
           {
             "@type": "WebSite",
-            "@id": "https://luciu5.github.io/#website",
-            "url": "https://luciu5.github.io/",
+            "@id": "https://charlestaragin.com/#website",
+            "url": "https://charlestaragin.com/",
             "name": "Charles Taragin",
             "description": "Research and open-source R software for antitrust, market definition, merger review, and trade policy analysis."
           },
           {
             "@type": "Person",
-            "@id": "https://luciu5.github.io/#person",
+            "@id": "https://charlestaragin.com/#person",
             "name": "Charles Taragin",
             "alternateName": "Charles S. Taragin",
-            "url": "https://luciu5.github.io/",
-            "image": "https://luciu5.github.io/the_bosses_of_the_senate.jpg",
+            "url": "https://charlestaragin.com/",
+            "image": "https://charlestaragin.com/the_bosses_of_the_senate.jpg",
             "jobTitle": "Principal Economist",
             "affiliation": {
               "@type": "Organization",

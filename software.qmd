@@ -9,9 +9,9 @@ include-in-header:
         "@context": "https://schema.org",
         "@type": "CollectionPage",
         "name": "The ioverse — Open-Source R Packages for Antitrust and Trade Policy",
-        "url": "https://luciu5.github.io/software.html",
+        "url": "https://charlestaragin.com/software.html",
         "author": {
-          "@id": "https://luciu5.github.io/#person"
+          "@id": "https://charlestaragin.com/#person"
         },
         "mainEntity": {
           "@type": "ItemList",

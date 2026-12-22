@@ -9,9 +9,9 @@ include-in-header:
         "@context": "https://schema.org",
         "@type": "CollectionPage",
         "name": "Research — Charles Taragin",
-        "url": "https://luciu5.github.io/research.html",
+        "url": "https://charlestaragin.com/research.html",
         "author": {
-          "@id": "https://luciu5.github.io/#person"
+          "@id": "https://charlestaragin.com/#person"
         },
         "mainEntity": {
           "@type": "ItemList",
@@ -93,7 +93,7 @@ include-in-header:
               "name": "Merger Effects and Uncertain Efficiencies: Evidence from Supreme Court Decisions on Banking",
               "author": ["David Benson", "Aaron Garner", "Gloria Sheu", "Charles S. Taragin"],
               "datePublished": "2026-12",
-              "url": "https://luciu5.github.io/papers/sc_mergereff.pdf"
+              "url": "https://charlestaragin.com/papers/sc_mergereff.pdf"
             },
             {
               "@type": "ScholarlyArticle",

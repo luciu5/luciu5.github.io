@@ -6,6 +6,7 @@ project:
     - research.qmd
     - software.qmd
   resources:
+    - CNAME
     - robots.txt
     - about.html
     - google3adb9b7d5876e929.html
@@ -17,7 +18,7 @@ project:
 website:
   title: "Charles Taragin"
   description: "Charles Taragin is a Principal Economist at the Federal Reserve Board studying antitrust, market definition, and merger review, and developer of the ioverse R packages."
-  site-url: "https://luciu5.github.io"
+  site-url: "https://charlestaragin.com"
   favicon: favicon.svg
   image: the_bosses_of_the_senate.jpg
   open-graph:
