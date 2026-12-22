@@ -1,0 +1,68 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - research.qmd
+    - software.qmd
+  resources:
+    - robots.txt
+    - about.html
+    - google3adb9b7d5876e929.html
+    - favicon.svg
+    - the_bosses_of_the_senate.jpg
+    - papers/sc_mergereff.pdf
+    - CharlesTaraginCV/CharlesTaraginCV.pdf
+
+website:
+  title: "Charles Taragin"
+  description: "Charles Taragin is a Principal Economist at the Federal Reserve Board studying antitrust, market definition, and merger review, and developer of the ioverse R packages."
+  site-url: "https://luciu5.github.io"
+  favicon: favicon.svg
+  image: the_bosses_of_the_senate.jpg
+  open-graph:
+    site-name: "Charles Taragin"
+    locale: en_US
+  twitter-card:
+    card-style: summary_large_image
+  search: false
+  navbar:
+    pinned: true
+    title: "Charles Taragin"
+    left:
+      - text: "Research"
+        href: research.qmd
+      - text: "Software"
+        href: software.qmd
+      - text: "CV"
+        href: CharlesTaraginCV/CharlesTaraginCV.pdf
+    right:
+      - icon: envelope
+        href: mailto:ctaragin@gmail.com
+        aria-label: Email Charles Taragin
+      - icon: github
+        href: https://github.com/luciu5
+        aria-label: GitHub profile
+      - icon: linkedin
+        href: https://www.linkedin.com/in/charles-taragin-b950a668
+        aria-label: LinkedIn profile
+  page-footer:
+    left: "Charles Taragin"
+    right:
+      - text: "Research"
+        href: research.qmd
+      - text: "Software"
+        href: software.qmd
+      - text: "CV"
+        href: CharlesTaraginCV/CharlesTaraginCV.pdf
+
+format:
+  html:
+    theme: darkly
+    css: styles.css
+    lang: en
+    toc: false
+    canonical-url: true
+    html-math-method: plain
+    code-copy: true
+    anchor-sections: false

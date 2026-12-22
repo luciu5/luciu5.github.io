@@ -1,0 +1,63 @@
+---
+title: "Charles Taragin"
+pagetitle: "Charles Taragin — Economist | Antitrust, Merger Review & R Software"
+title-prefix: ""
+description: "Charles Taragin is a Principal Economist at the Board of Governors of the Federal Reserve System studying market definition, merger review, and competition, and developer of the ioverse R packages."
+image: the_bosses_of_the_senate.jpg
+include-in-header:
+  - text: |
+      <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://luciu5.github.io/#website",
+            "url": "https://luciu5.github.io/",
+            "name": "Charles Taragin",
+            "description": "Research and open-source R software for antitrust, market definition, merger review, and trade policy analysis."
+          },
+          {
+            "@type": "Person",
+            "@id": "https://luciu5.github.io/#person",
+            "name": "Charles Taragin",
+            "alternateName": "Charles S. Taragin",
+            "url": "https://luciu5.github.io/",
+            "image": "https://luciu5.github.io/the_bosses_of_the_senate.jpg",
+            "jobTitle": "Principal Economist",
+            "affiliation": {
+              "@type": "Organization",
+              "name": "Board of Governors of the Federal Reserve System"
+            },
+            "knowsAbout": [
+              "Antitrust economics",
+              "Industrial organization",
+              "Market definition",
+              "Merger review",
+              "Merger simulation",
+              "Trade policy analysis",
+              "R software development"
+            ],
+            "sameAs": [
+              "https://github.com/luciu5",
+              "https://www.linkedin.com/in/charles-taragin-b950a668",
+              "https://oligopod.r-universe.dev/packages"
+            ]
+          }
+        ]
+      }
+      </script>
+---
+
+<figure id="historical-cartoon-container">
+  <img src="the_bosses_of_the_senate.jpg" id="historical-cartoon" width="1280" height="844" alt="Cartoon of corporate trusts towering over senators in the U.S. Senate chamber">
+  <figcaption class="cartoon-caption"><em>The Bosses of the Senate</em> by Joseph Keppler, 1889. Public domain.</figcaption>
+</figure>
+
+I am a Principal Economist at the Board of Governors of the Federal Reserve System. My [research](research.qmd) focuses on market definition and merger review. I study how economists’ assumptions about competition shape their predictions of who gains and who loses from a merger.
+
+Before joining the Board, I worked as an economist at the Federal Trade Commission and the Antitrust Division of the U.S. Department of Justice. Over nearly two decades in public service, I have led economic investigations and supported litigation involving retail banking, semiconductors, airlines, cinema and radio advertising, and parking services.
+
+I often study banking because detailed public data make it possible to revisit mergers that shaped U.S. antitrust law. In a [working paper on four Supreme Court decisions](papers/sc_mergereff.pdf), my coauthors and I ask whether the projected gains from those mergers would have reached depositors across income groups.
+
+I also develop the [ioverse](software.qmd), a collection of seven open-source R packages for antitrust and trade policy analysis. Each package is under active development in its own GitHub repository and is available separately through [R-universe](https://oligopod.r-universe.dev/packages).
