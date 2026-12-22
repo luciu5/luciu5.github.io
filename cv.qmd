@@ -29,8 +29,9 @@ include-in-header:
 <span class="cv-dates">September 2022–present · Washington, DC</span>
 </div>
 <ul>
-<li>Lead economic analyses of multiple regional and national bank mergers and divestitures, including the Board’s joint investigation with the U.S. Department of Justice into the Capital One/Discover merger.</li>
-<li>Conduct research on banking competition, geographic market definition, retail bank entry, corporate financial structure, merger screening, and foundational antitrust legal cases, publishing in peer-reviewed journals and the Federal Reserve’s <em>FEDS</em> series.</li>
+<li>Lead economic analyses of multiple regional and national bank mergers, including the Board’s joint investigation with the U.S. Department of Justice into the Capital One/Discover merger.</li>
+<li>Coordinate with stakeholders throughout merger reviews, including the Federal Reserve Board of Governors, the Federal Reserve Banks, the U.S. Department of Justice, and the Office of the Comptroller of the Currency (OCC).</li>
+<li>Conduct research on banking competition, geographic market definition, retail bank entry, corporate financial structure, merger screening, and foundational antitrust legal cases. Publish findings in peer-reviewed journals and the Federal Reserve’s <em>FEDS</em> series.</li>
 </ul>
 </div>
 

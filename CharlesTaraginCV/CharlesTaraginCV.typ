@@ -179,8 +179,9 @@ I have nearly two decades of experience in merger investigations and litigation 
   "Principal Economist",
   "September 2022–present",
   (
-    [Lead economic analyses of multiple regional and national bank mergers and divestitures, including the Board’s joint investigation with the U.S. Department of Justice into the Capital One/Discover merger.],
-    [Conduct research on banking competition, geographic market definition, retail bank entry, corporate financial structure, merger screening, and foundational antitrust legal cases, publishing in peer-reviewed journals and the Federal Reserve’s #emph[FEDS] series.],
+    [Lead economic analyses of multiple regional and national bank mergers, including the Board’s joint investigation with the U.S. Department of Justice into the Capital One/Discover merger.],
+    [Coordinate with stakeholders throughout merger reviews, including the Federal Reserve Board of Governors, the Federal Reserve Banks, the U.S. Department of Justice, and the Office of the Comptroller of the Currency (OCC).],
+    [Conduct research on banking competition, geographic market definition, retail bank entry, corporate financial structure, merger screening, and foundational antitrust legal cases. Publish findings in peer-reviewed journals and the Federal Reserve’s #emph[FEDS] series.],
   ),
 )
 
