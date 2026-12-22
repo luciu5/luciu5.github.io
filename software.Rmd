@@ -5,9 +5,11 @@ output: bookdown::html_document2
 
 ## The ioverse {#r-packages}
 
-The **ioverse** brings together seven open-source R packages for analyzing mergers, competition, and trade policy. Each package is under active development in its own GitHub repository. You can install each package separately from the [oligopod R-universe](https://oligopod.r-universe.dev/packages), which tracks development on GitHub.
+The **ioverse** brings together seven open-source R packages for analyzing mergers, competition, and trade policy. Each package is under active development in its own GitHub repository.
 
-The [shared ioverse repository](https://github.com/oligopod/ioverse) provides tools to install the packages as a group and check their compatibility. Three packages also have CRAN releases, which may differ from the development versions on R-universe.
+**For the current development versions, use [R-universe](https://oligopod.r-universe.dev/packages).** CRAN offers older versions of `antitrust`, `trade`, and `competitiontoolbox`.
+
+You can [install each package separately](#installation) or use the tools in the [shared ioverse repository](https://github.com/oligopod/ioverse) to install all seven and check their compatibility.
 
 <div class="software-grid">
 <div class="software-card">
@@ -17,7 +19,7 @@ The [shared ioverse repository](https://github.com/oligopod/ioverse) provides to
 <p class="paper-links">
 <a href="https://oligopod.r-universe.dev/antitrust">R-universe</a>
 <a href="https://github.com/luciu5/antitrust"><i class="fab fa-github"></i> GitHub</a>
-<a href="https://CRAN.R-project.org/package=antitrust">CRAN release</a>
+<a href="https://CRAN.R-project.org/package=antitrust">CRAN (older version)</a>
 </p>
 </div>
 
@@ -48,7 +50,7 @@ The [shared ioverse repository](https://github.com/oligopod/ioverse) provides to
 <p class="paper-links">
 <a href="https://oligopod.r-universe.dev/trade">R-universe</a>
 <a href="https://github.com/luciu5/trade"><i class="fab fa-github"></i> GitHub</a>
-<a href="https://CRAN.R-project.org/package=trade">CRAN release</a>
+<a href="https://CRAN.R-project.org/package=trade">CRAN (older version)</a>
 </p>
 </div>
 
@@ -79,7 +81,7 @@ The [shared ioverse repository](https://github.com/oligopod/ioverse) provides to
 <p class="paper-links">
 <a href="https://oligopod.r-universe.dev/competitiontoolbox">R-universe</a>
 <a href="https://github.com/luciu5/competitiontoolbox"><i class="fab fa-github"></i> GitHub</a>
-<a href="https://CRAN.R-project.org/package=competitiontoolbox">CRAN release</a>
+<a href="https://CRAN.R-project.org/package=competitiontoolbox">CRAN (older version)</a>
 <a href="https://daag.shinyapps.io/ct_shiny/"><i class="fas fa-display"></i> Open app</a>
 </p>
 </div>
@@ -87,7 +89,7 @@ The [shared ioverse repository](https://github.com/oligopod/ioverse) provides to
 
 ## Installation
 
-Run this code in a fresh R session to install the graphical interface and its dependencies. For a different package, replace `competitiontoolbox` with its name.
+Run this code in a fresh R session to install the development version of `competitiontoolbox` from R-universe along with its dependencies. For a different package, replace `competitiontoolbox` with its name.
 
 ```
 repos <- c(
@@ -100,4 +102,4 @@ install.packages("competitiontoolbox", repos = repos)
 
 The [installation guide](https://github.com/oligopod/ioverse#install-from-r-universe) explains how to install all seven packages together. To fit Stan models with `antitrustBayes`, you’ll also need CmdStan and a C++ toolchain.
 
-You can also install `antitrust`, `trade`, and `competitiontoolbox` from CRAN. For example, run `install.packages("antitrust")` with your usual CRAN mirror.
+If you use only a CRAN mirror, `install.packages("antitrust")` installs the older CRAN release. To get the development version, use `install.packages("antitrust", repos = repos)` with the repositories above.

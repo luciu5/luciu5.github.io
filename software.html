@@ -293,8 +293,9 @@ $(document).ready(function () {
 
 <div id="r-packages" class="section level2">
 <h2>The ioverse</h2>
-<p>The <strong>ioverse</strong> brings together seven open-source R packages for analyzing mergers, competition, and trade policy. Each package is under active development in its own GitHub repository. You can install each package separately from the <a href="https://oligopod.r-universe.dev/packages">oligopod R-universe</a>, which tracks development on GitHub.</p>
-<p>The <a href="https://github.com/oligopod/ioverse">shared ioverse repository</a> provides tools to install the packages as a group and check their compatibility. Three packages also have CRAN releases, which may differ from the development versions on R-universe.</p>
+<p>The <strong>ioverse</strong> brings together seven open-source R packages for analyzing mergers, competition, and trade policy. Each package is under active development in its own GitHub repository.</p>
+<p><strong>For the current development versions, use <a href="https://oligopod.r-universe.dev/packages">R-universe</a>.</strong> CRAN offers older versions of <code>antitrust</code>, <code>trade</code>, and <code>competitiontoolbox</code>.</p>
+<p>You can <a href="#installation">install each package separately</a> or use the tools in the <a href="https://github.com/oligopod/ioverse">shared ioverse repository</a> to install all seven and check their compatibility.</p>
 <div class="software-grid">
 <div class="software-card">
 <h3>
@@ -309,7 +310,7 @@ Compare merger predictions across models of price competition, quantity competit
 <p class="paper-links">
 <a href="https://oligopod.r-universe.dev/antitrust">R-universe</a>
 <a href="https://github.com/luciu5/antitrust"><i class="fab fa-github"></i> GitHub</a>
-<a href="https://CRAN.R-project.org/package=antitrust">CRAN release</a>
+<a href="https://CRAN.R-project.org/package=antitrust">CRAN (older version)</a>
 </p>
 </div>
 <div class="software-card">
@@ -355,7 +356,7 @@ Estimate how tariffs and import quotas affect buyers, domestic and foreign produ
 <p class="paper-links">
 <a href="https://oligopod.r-universe.dev/trade">R-universe</a>
 <a href="https://github.com/luciu5/trade"><i class="fab fa-github"></i> GitHub</a>
-<a href="https://CRAN.R-project.org/package=trade">CRAN release</a>
+<a href="https://CRAN.R-project.org/package=trade">CRAN (older version)</a>
 </p>
 </div>
 <div class="software-card">
@@ -401,7 +402,7 @@ Simulate horizontal and vertical mergers, tariffs, and quotas in a Shiny app wit
 <p class="paper-links">
 <a href="https://oligopod.r-universe.dev/competitiontoolbox">R-universe</a>
 <a href="https://github.com/luciu5/competitiontoolbox"><i class="fab fa-github"></i> GitHub</a>
-<a href="https://CRAN.R-project.org/package=competitiontoolbox">CRAN release</a>
+<a href="https://CRAN.R-project.org/package=competitiontoolbox">CRAN (older version)</a>
 <a href="https://daag.shinyapps.io/ct_shiny/"><i class="fas fa-display"></i> Open app</a>
 </p>
 </div>
@@ -409,7 +410,7 @@ Simulate horizontal and vertical mergers, tariffs, and quotas in a Shiny app wit
 </div>
 <div id="installation" class="section level2">
 <h2>Installation</h2>
-<p>Run this code in a fresh R session to install the graphical interface and its dependencies. For a different package, replace <code>competitiontoolbox</code> with its name.</p>
+<p>Run this code in a fresh R session to install the development version of <code>competitiontoolbox</code> from R-universe along with its dependencies. For a different package, replace <code>competitiontoolbox</code> with its name.</p>
 <pre><code>repos &lt;- c(
   oligopod = &quot;https://oligopod.r-universe.dev&quot;,
   Stan = &quot;https://stan-dev.r-universe.dev&quot;,
@@ -417,7 +418,7 @@ Simulate horizontal and vertical mergers, tariffs, and quotas in a Shiny app wit
 )
 install.packages(&quot;competitiontoolbox&quot;, repos = repos)</code></pre>
 <p>The <a href="https://github.com/oligopod/ioverse#install-from-r-universe">installation guide</a> explains how to install all seven packages together. To fit Stan models with <code>antitrustBayes</code>, you’ll also need CmdStan and a C++ toolchain.</p>
-<p>You can also install <code>antitrust</code>, <code>trade</code>, and <code>competitiontoolbox</code> from CRAN. For example, run <code>install.packages("antitrust")</code> with your usual CRAN mirror.</p>
+<p>If you use only a CRAN mirror, <code>install.packages("antitrust")</code> installs the older CRAN release. To get the development version, use <code>install.packages("antitrust", repos = repos)</code> with the repositories above.</p>
 </div>
 
 <script src="script.js"></script>
