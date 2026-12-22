@@ -22,6 +22,9 @@ jobs:
       - name: Set up Quarto
         uses: quarto-dev/quarto-actions/setup@v2
 
+      - name: Compile CV PDF with Typst
+        run: quarto typst compile --font-path CharlesTaraginCV/fonts CharlesTaraginCV/CharlesTaraginCV.typ CharlesTaraginCV/CharlesTaraginCV.pdf
+
       - name: Render Quarto website
         run: quarto render
 

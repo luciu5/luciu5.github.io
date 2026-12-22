@@ -5,6 +5,7 @@ project:
     - index.qmd
     - research.qmd
     - software.qmd
+    - cv.qmd
   resources:
     - CNAME
     - robots.txt
@@ -36,7 +37,7 @@ website:
       - text: "Software"
         href: software.qmd
       - text: "CV"
-        href: CharlesTaraginCV/CharlesTaraginCV.pdf
+        href: cv.qmd
     right:
       - icon: envelope
         href: mailto:ctaragin@gmail.com
@@ -55,7 +56,7 @@ website:
       - text: "Software"
         href: software.qmd
       - text: "CV"
-        href: CharlesTaraginCV/CharlesTaraginCV.pdf
+        href: cv.qmd
 
 format:
   html:

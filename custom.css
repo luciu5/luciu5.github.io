@@ -298,6 +298,93 @@ pre.sourceCode {
   border-radius: var(--border-radius-sm);
 }
 
+/* CV page */
+.cv-download-bar {
+  margin: 0.25rem 0 1.75rem 0;
+}
+
+.cv-download-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  background-color: var(--card-bg);
+  border: 1px solid var(--accent-color);
+  border-radius: var(--border-radius-sm);
+  color: var(--accent-color);
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.cv-download-btn:hover {
+  background-color: var(--accent-color);
+  color: var(--bg-primary);
+  text-decoration: none;
+}
+
+.cv-entry {
+  margin-bottom: 1.5rem;
+}
+
+.cv-entry-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.35rem 1rem;
+  margin-bottom: 0.45rem;
+}
+
+.cv-entry-header h3 {
+  font-size: 1.18rem;
+  margin: 0;
+}
+
+.cv-role {
+  color: var(--accent-color);
+  font-weight: 500;
+}
+
+.cv-dates {
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  font-style: italic;
+}
+
+.cv-entry ul {
+  margin: 0.35rem 0 0 0;
+  padding-left: 1.25rem;
+}
+
+.cv-entry li {
+  margin-bottom: 0.45rem;
+  line-height: 1.6;
+}
+
+.cv-compact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin-bottom: 1.25rem;
+}
+
+.cv-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.25rem 1rem;
+}
+
+.cv-skills-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
 /* Footer */
 footer.footer {
   background-color: var(--bg-secondary);

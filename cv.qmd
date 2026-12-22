@@ -1,0 +1,119 @@
+---
+title: "Curriculum Vitae"
+pagetitle: "Curriculum Vitae — Principal Economist"
+description: "Curriculum vitae of Charles Taragin, Principal Economist at the Board of Governors of the Federal Reserve System, with prior service at the FTC and DOJ Antitrust Division."
+include-in-header:
+  - text: |
+      <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "name": "Curriculum Vitae — Charles Taragin",
+        "url": "https://charlestaragin.com/cv.html",
+        "mainEntity": {
+          "@id": "https://charlestaragin.com/#person"
+        }
+      }
+      </script>
+---
+
+<p class="cv-download-bar">
+<a class="cv-download-btn" href="CharlesTaraginCV/CharlesTaraginCV.pdf" target="_blank" rel="noopener noreferrer"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i> Download CV (PDF)</a>
+</p>
+
+## Experience
+
+<div class="cv-entry">
+<div class="cv-entry-header">
+<h3>Federal Reserve Board <span class="cv-role">— Principal Economist</span></h3>
+<span class="cv-dates">September 2022–present · Washington, DC</span>
+</div>
+<ul>
+<li>Lead economic analyses of multiple regional and national bank mergers and divestitures, including the Board’s joint investigation with the U.S. Department of Justice into the Capital One/Discover merger.</li>
+<li>Conduct research on banking competition, geographic market definition, retail bank entry, corporate financial structure, merger screening, and foundational antitrust legal cases, publishing in peer-reviewed journals and the Federal Reserve’s <em>FEDS</em> series.</li>
+</ul>
+</div>
+
+<div class="cv-entry">
+<div class="cv-entry-header">
+<h3>Federal Trade Commission <span class="cv-role">— Economist</span></h3>
+<span class="cv-dates">June 2019–September 2022 · Washington, DC</span>
+</div>
+<ul>
+<li>Evaluated horizontal and vertical mergers alongside FTC attorneys, including vertical integration in the FTC’s challenge to NVIDIA’s proposed acquisition of Arm.</li>
+<li>Served as Acting Advisor to Federal Trade Commissioner Noah Phillips (2020), advising on competition policy and enforcement matters.</li>
+</ul>
+</div>
+
+<div class="cv-entry">
+<div class="cv-entry-header">
+<h3>Antitrust Division, U.S. Department of Justice <span class="cv-role">— Economist</span></h3>
+<span class="cv-dates">September 2007–May 2019 · Washington, DC</span>
+</div>
+<ul>
+<li>Worked on merger investigations and litigation involving health insurance (Anthem/Cigna), airlines (American Airlines/US Airways), cinema advertising (National CineMedia/Screenvision), sightseeing buses (Twin America), parking (Standard Parking/Central Parking), and radio advertising.</li>
+<li>Modeled how proposed tariffs and import quotas on washing machines and steel would affect prices and welfare during the first Trump administration.</li>
+<li>Developed the economic models and wrote core R and Stata code for simulations of horizontal mergers, tariffs, and quotas used in Antitrust Division investigations.</li>
+<li>Built web interfaces for merger and tariff simulations.</li>
+<li>Designed and maintained databases of more than 10 TB to support antitrust investigations and federal litigation.</li>
+</ul>
+</div>
+
+## Education
+
+<div class="cv-compact-list">
+<div class="cv-row"><span><strong>PhD, Economics</strong> — University of Michigan</span><span class="cv-dates">2007</span></div>
+<div class="cv-row"><span><strong>Master’s, Economics</strong> — University of Michigan</span><span class="cv-dates">2004</span></div>
+<div class="cv-row"><span><strong>Master’s, Public Policy</strong> — University of Chicago</span><span class="cv-dates">2000</span></div>
+<div class="cv-row"><span><strong>Bachelor’s, Economics</strong> — University of Chicago</span><span class="cv-dates">1999</span></div>
+</div>
+
+## Research & Software
+
+See [Research](research.qmd) for published papers, working papers, and code repositories, and [Software](software.qmd) for the seven open-source R packages in the **ioverse**.
+
+## Service & Training
+
+<div class="cv-entry">
+<div class="cv-entry-header">
+<h3>U.S. DOJ/KFTC Knowledge Exchange Program</h3>
+<span class="cv-dates">2018</span>
+</div>
+<p>Organized, co-wrote, and co-taught a three-day course on horizontal merger analysis for new economists at the Korea Fair Trade Commission (KFTC).</p>
+</div>
+
+<div class="cv-entry">
+<div class="cv-entry-header">
+<h3>Algorithmic Document Review</h3>
+<span class="cv-dates">2017</span>
+</div>
+<p>Trained machine learning models to identify documents relevant to Antitrust Division investigations.</p>
+</div>
+
+<div class="cv-entry">
+<div class="cv-entry-header">
+<h3>R Training</h3>
+<span class="cv-dates">2012–present</span>
+</div>
+<p>Wrote and co-taught short courses for economists and research analysts on using R for data analysis, visualization, regression, mapping, database access, and antitrust analysis.</p>
+</div>
+
+## Awards
+
+<div class="cv-compact-list">
+<div class="cv-row"><span>Team Special Achievement Award for work on the Capital One/Discover merger</span><span class="cv-dates">2025</span></div>
+<div class="cv-row"><span>EAG Management Award for Positive Externality</span><span class="cv-dates">2019</span></div>
+<div class="cv-row"><span>Team Award for work on Anthem/Cigna litigation</span><span class="cv-dates">2017</span></div>
+<div class="cv-row"><span>EAG Management Award for Extraordinary Achievement</span><span class="cv-dates">2016</span></div>
+<div class="cv-row"><span>Team Award for work on National CineMedia/Screenvision litigation</span><span class="cv-dates">2015</span></div>
+<div class="cv-row"><span>Team Award for work on American/US Airways litigation</span><span class="cv-dates">2014</span></div>
+<div class="cv-row"><span>EAG Management Award for Pushing Frontiers</span><span class="cv-dates">2010</span></div>
+</div>
+
+## Technical Skills
+
+<div class="cv-skills-grid">
+<div><strong>Methods:</strong> Merger simulation, structural econometrics, geographic market definition, bargaining models</div>
+<div><strong>Programming:</strong> R (package development), Python, C++, Java</div>
+<div><strong>Databases:</strong> PostgreSQL, DuckDB, SQLite, PostGIS, MySQL</div>
+</div>
