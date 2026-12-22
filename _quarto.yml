@@ -59,9 +59,13 @@ website:
 format:
   html:
     theme: darkly
-    css: styles.css
+    css: custom.css
     lang: en
     toc: false
+    grid:
+      body-width: 1000px
+      margin-width: 0px
+      sidebar-width: 0px
     canonical-url: true
     html-math-method: plain
     code-copy: true

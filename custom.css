@@ -38,10 +38,6 @@ body {
   color: var(--text-primary);
 }
 
-main.content {
-  max-width: 980px;
-}
-
 h1, h2, h3, h4, h5, h6,
 .title {
   font-family: 'Outfit', sans-serif;
@@ -49,9 +45,18 @@ h1, h2, h3, h4, h5, h6,
   font-weight: 700;
 }
 
-#title-block-header h1.title {
-  font-size: 2.4rem;
+#title-block-header {
   margin-bottom: 1.5rem;
+}
+
+#title-block-header h1.title {
+  font-size: 2.35rem;
+  margin-bottom: 0;
+}
+
+/* Keep YAML description for meta/OpenGraph tags without printing a duplicate subtitle */
+#title-block-header .description {
+  display: none;
 }
 
 h2 {
@@ -104,6 +109,11 @@ code {
   -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--card-border);
   box-shadow: 0 4px 20px var(--shadow-color);
+}
+
+.navbar > .navbar-container {
+  max-width: 1040px;
+  margin: 0 auto;
 }
 
 .navbar-brand,
@@ -197,13 +207,18 @@ code {
   font-size: 0.96rem;
   line-height: 1.6;
   margin: 0.45rem 0 0.65rem 0;
-  max-width: 880px;
+  max-width: 900px;
 }
 
-.paper-links {
+.paper-links,
+.paper-links p {
   display: flex;
   flex-wrap: wrap;
   gap: 14px;
+  margin: 0;
+}
+
+.paper-links {
   margin-top: 0.35rem;
 }
 
@@ -292,6 +307,8 @@ footer.footer {
 }
 
 footer.footer .nav-footer {
+  max-width: 1040px;
+  margin: 0 auto;
   padding: 0.85rem 1rem;
   font-size: 0.9rem;
 }
